@@ -8,3 +8,10 @@ Building the analyzer:
     ./configure && make
     cd ../analyzer
     ./configure && make
+
+If you also need to analyze Kernel code, continue as follows:
+
+    cd ..
+    git clone git@github.com:goblint/bench.git
+
+    
