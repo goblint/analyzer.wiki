@@ -1,1 +1,1 @@
-See the README file.
+See the [README](https://github.com/goblint/analyzer/blob/master/README.md) file.
