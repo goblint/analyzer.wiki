@@ -18,3 +18,14 @@
 
 ### Verify (Error)
 - [ ] seq-mthreaded-reduced/pals_opt-floodmax.3.1.ufo.UNBOUNDED.pals.c.v+cfa-reducer.yml (**could not reproduce locally**)
+
+
+### Incompatible ikinds
+- [X] loops-crafted-1/sumt2.yml [5822d3](https://github.com/goblint/analyzer/commit/5822d335d1514d9971464980edeb2854c254b26f)
+- [X] loops-crafted-1/sumt3.yml [5822d3](https://github.com/goblint/analyzer/commit/5822d335d1514d9971464980edeb2854c254b26f)
+- [X] loops-crafted-1/sumt4.yml [5822d3](https://github.com/goblint/analyzer/commit/5822d335d1514d9971464980edeb2854c254b26f)
+- [X] loops-crafted-1/sumt5.yml [5822d3](https://github.com/goblint/analyzer/commit/5822d335d1514d9971464980edeb2854c254b26f)
+- [X] loops-crafted-1/sumt6.yml [5822d3](https://github.com/goblint/analyzer/commit/5822d335d1514d9971464980edeb2854c254b26f)
+- [X] loops-crafted-1/sumt7.yml [5822d3](https://github.com/goblint/analyzer/commit/5822d335d1514d9971464980edeb2854c254b26f)
+- [X] loops-crafted-1/sumt8.yml [5822d3](https://github.com/goblint/analyzer/commit/5822d335d1514d9971464980edeb2854c254b26f)
+- [X] loops-crafted-1/sumt9.yml [5822d3](https://github.com/goblint/analyzer/commit/5822d335d1514d9971464980edeb2854c254b26f)
