@@ -29,3 +29,5 @@
 - [X] loops-crafted-1/sumt7.yml [5822d3](https://github.com/goblint/analyzer/commit/5822d335d1514d9971464980edeb2854c254b26f)
 - [X] loops-crafted-1/sumt8.yml [5822d3](https://github.com/goblint/analyzer/commit/5822d335d1514d9971464980edeb2854c254b26f)
 - [X] loops-crafted-1/sumt9.yml [5822d3](https://github.com/goblint/analyzer/commit/5822d335d1514d9971464980edeb2854c254b26f)
+- [X] loops/veris.c_NetBSD-libc_loop.yml [bfae2d](https://github.com/goblint/analyzer/commit/bfae2dfa0d320b33e3355a175bbb5416a8245560)
+- [X] loops/verisec_NetBSD-libc_loop.yml [bfae2d](https://github.com/goblint/analyzer/commit/bfae2dfa0d320b33e3355a175bbb5416a8245560)
