@@ -1,6 +1,9 @@
 ## Arguably unsound
 - [ ] sv-comp/sv-benchmarks/c/loops/linear_search.c : Argument whether reading from memory with indeterminate value is UB.
 
+## Unsound
+- [ ] goblint-regression/28-race_reach_19-callback_racing.yml
+
 ## Crashes
 ### Region offset: Type mismatch #118
 - [ ] ldv-linux-3.16-rc1/205_9a_array_unsafes_linux-3.16-rc1.tar.xz-205_9a-drivers--net--arcnet--rfc1201.ko-entry_point.cil.out.i
