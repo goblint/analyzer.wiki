@@ -2,7 +2,7 @@
 - [ ] sv-comp/sv-benchmarks/c/loops/linear_search.c : Argument whether reading from memory with indeterminate value is UB.
 
 ## Unsound
-- [ ] goblint-regression/28-race_reach_19-callback_racing.yml
+- [x] goblint-regression/28-race_reach_19-callback_racing.yml (Fixed after update to test a15d799)
 
 ## Crashes
 ### Region offset: Type mismatch #118
